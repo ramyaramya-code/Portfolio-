@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Digital Portfolio - Ramya S</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <h1>My Digital Portfolio</h1>
+
+    <h2>Hello, I’m <span>Ramya S</span></h2>
+
+    <p>2nd Year BCAB Student at MMES Women’s Arts & Science College</p>
+
+  </header>
+
+  <!-- Navigation -->
+
+  <nav>
+
+    <button onclick="showSection('about')">About</button>
+
+    <button onclick="showSection('project')">Project</button>
+
+    <button onclick="showSection('contact')">Contact</button>
+
+  </nav>
+
+  <!-- Sections -->
+
+  <main>
+
+    <!-- About -->
+
+    <section id="about" class="content">
+
+      <h2>About Me</h2>
+
+      <p>I am a student passionate about web design and development.  
+
+         I love creating unique and simple websites.  
+
+         My goal is to become a professional web developer.</p>
+
+      <ul>
+
+        <li>📚 Course: BCA (2nd Year, Odd Semester)</li>
+
+        <li>🏫 College: MMES Women’s Arts & Science College</li>
+
+        <li>💻 Skills: HTML, CSS, JavaScript</li>
+
+      </ul>
+
+    </section>
+
+    <!-- Project -->
+
+    <section id="project" class="content">
+
+      <h2>My Project</h2>
+
+      <p>🌐 My Digital Portfolio – A creative personal website built with  
+
+         HTML, CSS, and JavaScript.  
+
+         It shows my details, skills, and goals in a modern way.</p>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact" class="content">
+
+      <h2>Contact Me</h2>
+
+      <form id="contactForm">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send</button>
+
+      </form>
+
+      <p id="msg"></p>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2025 My Digital Portfolio | Made for Ramya S</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
